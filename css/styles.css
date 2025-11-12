@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+}
+
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 30px;
+    font-size: 16px;
+}
+
+nav {
+    display: flex;
+    width: 90%;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.header-navigation{
+    display: flex;
+    gap: 40px;
+}
+.header-controls{
+    display: flex;
+    gap: 29px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #e63946;
+}
+
+.container {
+    display: flex;
+    flex: 1;
+    padding: 40px 60px;
+    gap: 40px;
+}
+
+.about-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.about-content .image img {
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.about-content .text h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.why {
+    background-color: #2a2a2a;
+    padding: 40px 0;
+}
+
+.why h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.product-item {
+    background: #333;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+    text-align: center;
+}
+
+.product-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.new-arrivals {
+    background-color: #222;
+}
+
+/* Футер */
+footer {
+    background-color: #660000;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 60px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.footer-left {
+    display: flex;
+    flex-direction: column;
+    gap: 21px;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.footer-left a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.footer-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 20px;
+    font-size: 16px;
+}
